@@ -1,0 +1,14 @@
+{
+  "asset_name": "BridgeV2",
+  "address": "0x451c54981C7DA5d95901b770C540547cF5FE0A2D",
+  "etherscan_url": "https://etherscan.io/address/0x451c54981C7DA5d95901b770C540547cF5FE0A2D#code",
+  "contract_name": "TransparentUpgradeableProxy",
+  "compiler_version": "v0.8.24+commit.e11b9ed9",
+  "implementation_address": "0xc1fe8a0daed7e912d3b5b56ff6e05f17d82059c8",
+  "file_count": 229,
+  "foundry_build": {
+    "status": "success",
+    "exit_code": 0,
+    "summary_tail": "  |                              ^^^^^^^^^^^^^^^^^\n  |\n  = help: https://book.getfoundry.sh/reference/forge/forge-lint#unused-import\n\nnote[unused-import]: unused imports should be removed\n --> src/contracts/LBTC/BridgeTokenAdapter.sol:5:9\n  |\n5 | import {Math} from \"@openzeppelin/contracts/utils/math/Math.sol\";\n  |         ^^^^\n  |\n  = help: https://book.getfoundry.sh/reference/forge/forge-lint#unused-import\n\nnote[asm-keccak256]: use of inefficient hashing mechanism; consider using inline assembly\n   --> src/contracts/LBTC/BridgeTokenAdapter.sol:383:30\n    |\n383 |         bytes32 legacyHash = keccak256(rawPayload[4:]); // TODO: remove when bascule support sha256\n    |                              ^^^^^^^^^^^^^^^^^^^^^^^^^\n    |\n    = help: https://book.getfoundry.sh/reference/forge/forge-lint#asm-keccak256\n"
+  }
+}
